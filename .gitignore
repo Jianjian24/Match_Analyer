@@ -1,0 +1,15 @@
+.env
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+data/cache/
+.streamlit/secrets.toml
+.idea/
+.vscode/
+*.egg-info/
+dist/
+build/
